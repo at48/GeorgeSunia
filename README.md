@@ -1,2 +1,3 @@
 # GeorgeSunia
-Cool pictures and media and stuff.
+
+Awesome website dedicated to hosting images of George Sun, a living descendant of Sun Tzu.
